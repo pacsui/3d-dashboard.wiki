@@ -28,7 +28,11 @@ script_export_mode=1
 script_encryption_key=""
 ```
 
-Simply run ```godot --path {REPO PATH} --export HTML5``` will start compiling project for web.
+Simply run : 
+```bash
+godot --path {REPO PATH} --export HTML5
+```
+
 This will create a folder ```Exports``` as defined in this config path ```export_path="Exports/index.html"```, For automation of exports for build systems change this path where html and pck files must be exported to.
 
 A basic build system has been setup in github actions (which is currently broken)
