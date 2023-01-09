@@ -1,7 +1,3 @@
-This is a third person styled game which revolves around main character (Gracy/Athena/Saraswathi) exploring the campus and looking out for nodes planted across campus. The game also has links to internal IIITH OneM2M server which leads it to live update the campus lighting and node data values.
-
-![image](https://user-images.githubusercontent.com/37984032/211262236-182c2c2e-1033-4678-9e7c-1d06a02a38f6.png)
-
 ## Configuration Settings
 
 Some configuration settings have been provided ingame via the settings page ```ESC```
