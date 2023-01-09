@@ -2,7 +2,7 @@
 
 Due to this being run on web doing HTTP requests, Cross origin policy has to be properly setup. Due to limited access in IIIT, a proxy server was setup to mimic as onem2m server using flask.
 
-### [iiit-misc/Servers/proxy_onem2m](https://github.com/itspacchu/iiit-misc/tree/main/Servers/proxy_onem2m)
+### [Onem2m Proxy](https://github.com/itspacchu/iiit-misc/tree/main/Servers/proxy_onem2m)
 
 > This can be setup much better using nginx and using add_header option, This is a quick and dirty implementation for quick prototyping.
 
