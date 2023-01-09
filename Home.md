@@ -6,4 +6,5 @@ This is an openworld (campus) exploration game for exploring deployed nodes in I
 
 <hr>
 
-
+This project aims to deliver a better and smoother implementation of IIIT's 3D-Dashboard which is originally written in javascript.
+GRACE achieves optimal performance by using more optimized meshes and a game engine, [GODOT](https://godotengine.org) which is an opensource game engine.
